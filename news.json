@@ -1,7 +1,9 @@
 {
-  "generatedAt": "2026-12-08T08:21:42.812Z",
+  "generatedAt": "2026-12-09T07:46:49.449Z",
   "demo": false,
-  "errors": [],
+  "errors": [
+    "영국 The Royal Mint: HTTP 429"
+  ],
   "sources": [
     {
       "name": "CoinWeek",
@@ -43,75 +45,71 @@
       "name": "미국 U.S. Mint",
       "mode": "공식 도메인 뉴스 검색",
       "ok": true,
-      "candidates": 1
+      "candidates": 2
     },
     {
       "name": "캐나다 Royal Canadian Mint",
       "mode": "공식 도메인 뉴스 검색",
       "ok": true,
-      "candidates": 7
+      "candidates": 8
     },
     {
       "name": "영국 The Royal Mint",
       "mode": "공식 도메인 뉴스 검색",
-      "ok": true,
-      "candidates": 2
+      "ok": false,
+      "error": "HTTP 429"
     },
     {
       "name": "호주 Perth Mint",
       "mode": "공식 도메인 뉴스 검색",
       "ok": true,
-      "candidates": 14
+      "candidates": 15
     }
   ],
   "articles": [
     {
-      "title": "영국 왕립 조폐국, 2027 브리타니아 1온스 금화 튜브 출시",
-      "originalTitle": "Britannia 2027 1oz Gold Bullion Ten-Coin Tube - The Royal Mint",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOQW1vaS05T3hyNnl3SFZDeUtHMEJPd1FwY0R3N2xETXBUWFhBcTFOMlpwSWV6S1pCOWJyOFhPRHpMaDdBWFpXZ096NTRXYVZoaXlQbmFmb1d0UHJsR3ZVY205MWZ2OTcxTHQ3WWZDbUczZ2hVOGpmSG8zN0JGZkQtaGl1QkV6eTN0QkdjVWRBN0gwbnRzc1g4NEt2MzNWQ3dPNFhVWjd5bkRQUmptNHlDbHZnTjNuTzIxLWY4Q3dpdTgtdV8teHZoRVZWM1Y4NV9ROEczSWlQQXlMTzBnRWhKNXBmeWg?oc=5",
-      "published": "2026-12-06T02:07:56.000Z",
-      "publisher": "The Royal Mint",
-      "sourceName": "영국 The Royal Mint",
-      "collectionMode": "공식 도메인 뉴스 검색",
-      "category": "신제품·발행",
-      "summary": "영국 왕립 조폐국에서 2027년형 브리타니아 1온스 금화 10개입 튜브 상품을 출시했습니다. 투자용 불리온 제품으로, 상세 구매 정보는 조폐국을 통해 확인 가능합니다.",
-      "summaryBasis": "RSS 제목·발췌",
-      "imageUrl": "",
-      "keywords": [
-        "영국 왕립 조폐국",
-        "브리타니아",
-        "불리온"
-      ],
-      "figures": [
-        {
-          "label": "중량",
-          "value": "1온스"
-        },
-        {
-          "label": "구성",
-          "value": "10개입 튜브"
-        }
-      ],
-      "country": "영국",
-      "metal": "금",
-      "coinType": "불리온"
-    },
-    {
-      "title": "캐나다 왕립 조폐국, 루나 이어 오브 더 고트(Lunar Year of the Goat) 은화 디자인 공개",
-      "originalTitle": "Behind the Design: Lunar Year of the Goat $15 Fine Silver Coin - The Royal Canadian Mint",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQTRMcVZCSkxzdklmemphb1JLTExybVk5VVhPdVMtRngtbERGSFVveGpKTTRqVWhOR0hMVjZHTFExY1FacnhvSklueFotdmZPcjU4d1ZLUGtuUEtiTmpZWHFrT1UxTU9SQ2VxSlYzMjdPR0FqNG1YZXVpYTNYXzBIYURn?oc=5",
-      "published": "2026-12-04T21:11:01.000Z",
+      "title": "캐나다 왕립 조폐국, 2027년형 메이플 리프 0.5g 순금 주화 출시",
+      "originalTitle": "Iconic Maple Leaf – 0.5g Pure Gold Coin (2027) - The Royal Canadian Mint",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdVIyQlhuRHVERVRSVlNGN2wyeEh1UWVVaXV4d05lWXBpcFU1RE9ZblJKd2trb2F6QjF4ckZqRk94X0M0eVZrZFR6bm9aS256LWduVkM0dmZOSHE1cHRVN2k2Z2ltbTBQRlJ5aEFFTl9SbGI2S2Zpb3ExVmJNM2N4cDdfUjh1eVFyZ2dXVDU2NFE?oc=5",
+      "published": "2026-12-07T21:42:18.000Z",
       "publisher": "The Royal Canadian Mint",
       "sourceName": "캐나다 Royal Canadian Mint",
       "collectionMode": "공식 도메인 뉴스 검색",
       "category": "신제품·발행",
-      "summary": "캐나다 왕립 조폐국이 15달러 액면가의 루나 이어 오브 더 고트(염소의 해) 기념 은화 디자인을 공개했습니다. 해당 제품의 디자인 배경과 상세 정보는 조폐국 공식 채널을 통해 확인할 수 있습니다.",
+      "summary": "캐나다 왕립 조폐국이 2027년형 아이코닉 메이플 리프 0.5g 순금 주화를 선보였습니다. 해당 제품은 투자 및 수집용으로 출시되었으며, 상세한 발행 정보는 원문 확인이 필요합니다.",
       "summaryBasis": "RSS 제목·발췌",
       "imageUrl": "",
       "keywords": [
         "캐나다 왕립 조폐국",
-        "기념주화",
-        "염소의 해"
+        "메이플 리프",
+        "순금 주화"
+      ],
+      "figures": [
+        {
+          "label": "중량",
+          "value": "0.5g"
+        }
+      ],
+      "country": "캐나다",
+      "metal": "금",
+      "coinType": "불리온"
+    },
+    {
+      "title": "캐나다 왕립 조폐국, 2027년 양의 해 15달러 은화 디자인 공개",
+      "originalTitle": "Behind the Design: Lunar Year of the Goat $15 Fine Silver Coin - Royal Canadian Mint",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQTRMcVZCSkxzdklmemphb1JLTExybVk5VVhPdVMtRngtbERGSFVveGpKTTRqVWhOR0hMVjZHTFExY1FacnhvSklueFotdmZPcjU4d1ZLUGtuUEtiTmpZWHFrT1UxTU9SQ2VxSlYzMjdPR0FqNG1YZXVpYTNYXzBIYURn?oc=5",
+      "published": "2026-12-06T08:00:00.000Z",
+      "publisher": "Royal Canadian Mint",
+      "sourceName": "캐나다 Royal Canadian Mint",
+      "collectionMode": "공식 도메인 뉴스 검색",
+      "category": "신제품·발행",
+      "summary": "캐나다 왕립 조폐국이 2027년 양의 해를 기념하는 15달러 순은 기념주화의 디자인을 공개했습니다. 해당 제품의 상세 정보는 조폐국 공식 홈페이지에서 확인할 수 있습니다.",
+      "summaryBasis": "RSS 제목·발췌",
+      "imageUrl": "",
+      "keywords": [
+        "캐나다 왕립 조폐국",
+        "양의 해",
+        "기념주화"
       ],
       "figures": [
         {
@@ -124,7 +122,7 @@
       "coinType": "기념주화"
     },
     {
-      "title": "미 조폐국, 로빈 기념 금화 및 은메달 출시",
+      "title": "미 조폐국, 로빈(Robin) 테마 골드 코인 및 실버 메달 출시",
       "originalTitle": "Robin Swings Onto U.S. Mint Gold Coin and Silver Medals",
       "url": "https://www.coinnews.net/2026/12/03/robin-swings-onto-u-s-mint-gold-coin-and-silver-medals/",
       "published": "2026-12-03T14:32:36.000Z",
@@ -132,21 +130,21 @@
       "sourceName": "CoinNews.net",
       "collectionMode": "직접 RSS",
       "category": "신제품·발행",
-      "summary": "미국 조폐국이 코믹 아트 컬렉션의 다섯 번째 시리즈로 배트맨의 조력자인 로빈을 주제로 한 신제품을 출시합니다. 0.5온스 24K 금화와 2.5온스 및 1온스 규격의 .999 순은 메달이 포함됩니다. 주문은 동부 표준시 기준 정오부터 시작됩니다.",
+      "summary": "미국 조폐국이 코믹 아트 컬렉션의 다섯 번째 시리즈로 배트맨의 조력자인 로빈을 주제로 한 신제품을 출시합니다. 24K 0.5온스 골드 프루프 코인과 2.5온스 및 1온스 규격의 .999 순은 메달이 포함됩니다. 해당 제품들은 2025년 시리즈의 일환으로 판매가 시작됩니다.",
       "summaryBasis": "RSS 제목·발췌",
       "imageUrl": "https://www.coinnews.net/wp-content/uploads/2026/12/2026-Comic-Art-Robin-Gold-Coin-and-Silver-Medal-bg.jpg",
       "keywords": [
-        "미국 조폐국",
+        "미 조폐국",
         "로빈",
         "기념주화"
       ],
       "figures": [
         {
-          "label": "금화 중량",
+          "label": "골드 코인 중량",
           "value": "0.5온스"
         },
         {
-          "label": "은메달 중량",
+          "label": "실버 메달 중량",
           "value": "2.5온스, 1온스"
         }
       ],
@@ -155,7 +153,7 @@
       "coinType": "기념주화"
     },
     {
-      "title": "미 조폐국 주간 판매 보고: 트럼프 금화 출시 및 1달러 주화 판매량 증가",
+      "title": "미 조폐국 주간 판매 보고: 트럼프 금화 데뷔 및 1달러 주화 판매 호조",
       "originalTitle": "US Mint Sales: Trump Gold Coin Debuts, $1s Top 14 Million",
       "url": "https://www.coinnews.net/2026/11/25/mint-sales-trump-gold-coin-debuts/",
       "published": "2026-11-26T03:16:12.000Z",
@@ -163,22 +161,18 @@
       "sourceName": "CoinNews.net",
       "collectionMode": "직접 RSS",
       "category": "판매·수요",
-      "summary": "미 조폐국의 최신 주간 판매 보고서에 따르면 허버트 후버 대통령 은메달과 2026-W 250달러 도널드 트럼프 대통령 기념 금화가 판매 상위를 기록했습니다. 또한 트럼프 1달러 주화 1,000개입 백 판매가 시작되면서 해당 시리즈의 누적 판매량이 1,400만 개를 돌파했습니다.",
+      "summary": "미 조폐국의 최신 주간 판매 보고서에 따르면 허버트 후버 실버 메달과 2026-W 250달러 도널드 트럼프 프루프 금화가 판매 상위권을 기록했습니다. 또한 트럼프 1달러 주화 1,000개입 백 단위 판매가 시작되면서 해당 시리즈의 누적 판매량이 1,400만 개를 돌파했습니다.",
       "summaryBasis": "RSS 제목·발췌",
       "imageUrl": "https://www.coinnews.net/wp-content/uploads/2026/11/1776-2026-President-Donald-J-Trump-1-Coins-CoinNews-Photo.jpg",
       "keywords": [
         "미 조폐국",
         "판매량",
-        "트럼프 기념주화"
+        "트럼프 금화"
       ],
       "figures": [
         {
-          "label": "누적 판매량",
+          "label": "1달러 주화 누적 판매량",
           "value": "1,400만 개 이상"
-        },
-        {
-          "label": "금화 액면가",
-          "value": "250달러"
         }
       ],
       "country": "미국",
@@ -186,7 +180,29 @@
       "coinType": "기념주화"
     },
     {
-      "title": "미 조폐국, 2027년 워킹 독(Working Dogs) 기념주화 출시",
+      "title": "미 조폐국, 2027년 워킹 독(Working Dogs) 기념주화 판매",
+      "originalTitle": "Shop 2027 Working Dogs Commemorative Coin - U.S. Mint (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1IU0ljei1IR1BzWDhyNGM3d3RYZGozcDNJNWgxR0FwRWU4eGx3eDh6MUhDdHFtOEtlUTNreGRrY1lWQVMxSTFxQWxqR1BvQzh6VVZXTXMzRnhrcUJqeXgwRERWby0tRE5rTnJaNQ?oc=5",
+      "published": "2026-11-22T20:16:07.000Z",
+      "publisher": "U.S. Mint (.gov)",
+      "sourceName": "미국 U.S. Mint",
+      "collectionMode": "공식 도메인 뉴스 검색",
+      "category": "신제품·발행",
+      "summary": "미국 조폐국에서 2027년형 워킹 독 기념주화를 출시하여 판매를 시작했습니다. 해당 제품에 대한 상세한 사양 및 발행 정보는 공식 홈페이지를 통해 확인할 수 있습니다.",
+      "summaryBasis": "RSS 제목·발췌",
+      "imageUrl": "",
+      "keywords": [
+        "미 조폐국",
+        "기념주화",
+        "워킹 독"
+      ],
+      "figures": [],
+      "country": "미국",
+      "metal": "",
+      "coinType": "기념주화"
+    },
+    {
+      "title": "미 조폐국, 2027년 워킹 독 5달러 기념주화 판매",
       "originalTitle": "Shop 2027 Working Dogs Commemorative Coin - $5 Dollar - U.S. Mint (.gov)",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBaWTVEaHNmRXk2RGVOQjN6bUV2OG9fOU9rUU1lX0Fsd1NQTXp1NEFrbXNoQmlMZW9paVV6cHFnMnVFcUpROWxlb1lFUHJQSVBnZk9qSEI2OTNDX0ZlNTB6bzJCQkxzbERWWmw1SlQ0UUhOblZKSlhF?oc=5",
       "published": "2026-11-21T20:35:54.000Z",
@@ -194,11 +210,11 @@
       "sourceName": "미국 U.S. Mint",
       "collectionMode": "공식 도메인 뉴스 검색",
       "category": "신제품·발행",
-      "summary": "미국 조폐국에서 2027년형 워킹 독(Working Dogs) 기념주화를 출시합니다. 액면가 5달러의 기념주화로, 자세한 사양과 발행 정보는 조폐국 공식 홈페이지를 통해 확인할 수 있습니다.",
+      "summary": "미국 조폐국이 2027년형 워킹 독 기념주화 5달러 액면가 제품을 출시했습니다. 상세한 제품 사양은 공식 판매처를 통해 확인 가능합니다.",
       "summaryBasis": "RSS 제목·발췌",
       "imageUrl": "",
       "keywords": [
-        "미국 조폐국",
+        "미 조폐국",
         "기념주화",
         "워킹 독"
       ],
@@ -221,7 +237,7 @@
       "sourceName": "Numismatic News / World Coin News",
       "collectionMode": "전문매체 뉴스 검색",
       "category": "제도·정책",
-      "summary": "주화 및 불리온 제품에 적용되던 판매세 면제 혜택이 2027년에 종료될 위험에 처해 있습니다. 관련 제도 변화가 수집가와 투자 시장에 미칠 영향에 대해 업계의 우려가 제기되고 있습니다. 세부적인 정책 변화 내용은 원문 확인이 필요합니다.",
+      "summary": "주화 및 불리온 제품에 적용되던 판매세 면제 혜택이 2027년에 종료될 위험에 처해 있습니다. 관련 업계와 수집가들에게 영향을 미칠 수 있는 제도적 변화로, 세부 내용은 원문 확인이 필요합니다.",
       "summaryBasis": "RSS 제목·발췌",
       "imageUrl": "",
       "keywords": [
@@ -230,12 +246,12 @@
         "불리온"
       ],
       "figures": [],
-      "country": "미국",
+      "country": "",
       "metal": "",
       "coinType": "불리온"
     },
     {
-      "title": "퍼스 조폐국, 2027 캥거루 1/10온스 금화 출시",
+      "title": "퍼스 조폐국, 2027년형 캥거루 1/10온스 금 불리온 주화 출시",
       "originalTitle": "Kangaroo 2027 1/10oz Gold Bullion Coin - The Perth Mint",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPN25yWU1yOEgxckhkTzVXTFRfcnBxSmtmMl9xbl94TXpJaXJFTHVLZ0VYZW5vNVBFbHhjR3VZcnpmVWJ4SzFLZWFlbWlMdGJIOEpyU3k0YTRWRlZtbnlwT05HVTNxLUIwcXNZbmtLNm45SDB4VElJbzhHYzdwWURDUzA3cjBCQWlONzgzSkZWQkdpUzBXNy1ZcGZTYndiQS1vakdZTWd3?oc=5",
       "published": "2026-11-10T15:13:17.000Z",
@@ -243,13 +259,13 @@
       "sourceName": "호주 Perth Mint",
       "collectionMode": "공식 도메인 뉴스 검색",
       "category": "신제품·발행",
-      "summary": "호주 퍼스 조폐국이 2027년형 캥거루 1/10온스 금 불리온 주화를 출시했습니다. 투자용으로 제작된 해당 제품의 상세 사양은 조폐국 홈페이지에서 확인할 수 있습니다.",
+      "summary": "호주 퍼스 조폐국이 2027년형 캥거루 1/10온스 금 불리온 주화를 출시했습니다. 투자용으로 제작된 해당 주화의 상세 정보는 퍼스 조폐국 공식 채널을 통해 확인할 수 있습니다.",
       "summaryBasis": "RSS 제목·발췌",
       "imageUrl": "",
       "keywords": [
         "퍼스 조폐국",
         "캥거루",
-        "불리온"
+        "금 불리온"
       ],
       "figures": [
         {
@@ -262,7 +278,7 @@
       "coinType": "불리온"
     },
     {
-      "title": "퍼스 조폐국, 2027 캥거루 1온스 플래티넘 불리온 출시",
+      "title": "퍼스 조폐국, 2027년형 캥거루 1온스 플래티넘 불리온 주화 출시",
       "originalTitle": "Australian Kangaroo 2027 1oz Platinum Bullion Coin - The Perth Mint",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQallYNEZlZ2c5UFFZLWdnalA5LTRBb2Q5ZG9aYUoyU2t1VXY3N3NsZmZpUlNkSXVTYzRJbjZROEMySDhKRUplYjBDTC1jWGNxYWpYZ1RuQUF0T2w4WFUzRm5XNEtzUnlyb3lya0JMR01mbkRvVktIV0N1WkJpY2N4dzktS2gycjJiUndkY0tCVlM3aEZrbllWWnUwT3FQRm45WDgxRmlBYw?oc=5",
       "published": "2026-11-10T09:14:12.000Z",
@@ -270,7 +286,7 @@
       "sourceName": "호주 Perth Mint",
       "collectionMode": "공식 도메인 뉴스 검색",
       "category": "신제품·발행",
-      "summary": "호주 퍼스 조폐국에서 2027년형 캥거루 1온스 플래티넘 불리온 주화를 새롭게 출시했습니다. 투자용 제품으로 상세 정보는 조폐국을 통해 확인 가능합니다.",
+      "summary": "호주 퍼스 조폐국이 2027년형 캥거루 1온스 플래티넘 불리온 주화를 출시했습니다. 투자용으로 발행된 해당 주화의 상세 정보는 원문 확인이 필요합니다.",
       "summaryBasis": "RSS 제목·발췌",
       "imageUrl": "",
       "keywords": [
@@ -289,21 +305,21 @@
       "coinType": "불리온"
     },
     {
-      "title": "퍼스 조폐국, 2027 캥거루 1온스 은화 튜브 출시",
-      "originalTitle": "Australian Kangaroo 2027 1oz Silver Bullion Coins in Tube - The Perth Mint",
+      "title": "퍼스 조폐국, 2027년형 캥거루 1온스 은 불리온 주화 튜브 판매",
+      "originalTitle": "Kangaroo 2027 1oz Silver Bullion Coins in Tube - The Perth Mint",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUWdhUDNxaWUzYjVIbkJaeGVPODNoeXFGTThPVEZyNG9LZmJZTXhRMXRyUTlVQlI2NUo5V2tjdTJaSWtwWTh6R2FMb0VtRlozN2FkRndtbXpHTUZQZmJwZTFldzJQM0c5cVc5dWdlODNTTWY4ckpVeWJIZkMwZlpTV3dFa2JxZnJBU0dyOTU5OFROZW5qcVp3MzkzZVFCa2tZSWI2TkFFanZ5RWdmR3o4?oc=5",
       "published": "2026-11-10T06:13:32.000Z",
       "publisher": "The Perth Mint",
       "sourceName": "호주 Perth Mint",
       "collectionMode": "공식 도메인 뉴스 검색",
       "category": "신제품·발행",
-      "summary": "호주 퍼스 조폐국에서 2027년형 캥거루 1온스 은 불리온 주화 튜브 상품을 출시했습니다. 투자용 은화로, 상세 구매 정보는 조폐국 홈페이지에서 확인할 수 있습니다.",
+      "summary": "호주 퍼스 조폐국이 2027년형 캥거루 1온스 은 불리온 주화를 튜브 단위로 판매합니다. 투자용 제품으로 상세 사양은 공식 홈페이지를 통해 확인할 수 있습니다.",
       "summaryBasis": "RSS 제목·발췌",
       "imageUrl": "",
       "keywords": [
         "퍼스 조폐국",
         "캥거루",
-        "은화"
+        "은 불리온"
       ],
       "figures": [
         {
@@ -316,7 +332,7 @@
       "coinType": "불리온"
     },
     {
-      "title": "중국 금화 판매 증가 및 주얼리 수요 감소",
+      "title": "중국, 금화 판매 증가 및 주얼리 수요 감소",
       "originalTitle": "Around the World: Gold Coins Sales Up, Jewelry Down in China - Numismatic News",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPX0V6SVoyM2g3ZENSV1g1OGowd0VjaXFZWklreW9BbTE4aVdiOHQzamk0QS1PZGNjU08wU3N5ZTFoWjM1TmdGd0sxZUpFdkhWTkZXMXdGRXFrQkhYby1yUTAySjE2bnF2VWYyX3RnaU4yMUExc29OZ0s4TUxzdVJsdnBKTmdxSFZFZ2ZKRy1uVDFsQkU?oc=5",
       "published": "2026-11-09T08:00:00.000Z",
@@ -324,13 +340,13 @@
       "sourceName": "Numismatic News / World Coin News",
       "collectionMode": "전문매체 뉴스 검색",
       "category": "판매·수요",
-      "summary": "최근 중국 시장에서 금화에 대한 투자 수요는 증가한 반면, 금 주얼리에 대한 수요는 감소하는 추세가 나타나고 있습니다. 시장의 구체적인 수치와 분석은 원문 확인이 필요합니다.",
+      "summary": "중국 시장에서 금화에 대한 판매 수요는 증가하고 있으나, 금 주얼리에 대한 수요는 감소하는 추세를 보이고 있습니다. 시장 동향에 관한 자세한 내용은 원문 확인이 필요합니다.",
       "summaryBasis": "RSS 제목·발췌",
       "imageUrl": "",
       "keywords": [
         "중국",
         "금화",
-        "수요"
+        "판매 수요"
       ],
       "figures": [],
       "country": "중국",
