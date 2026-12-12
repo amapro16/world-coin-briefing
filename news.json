@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T12:10:36.527Z",
+  "generatedAt": "2026-12-12T12:22:34.612Z",
   "demo": false,
   "errors": [],
   "sources": [
@@ -49,13 +49,13 @@
       "name": "캐나다 Royal Canadian Mint",
       "mode": "공식 도메인 뉴스 검색",
       "ok": true,
-      "candidates": 11
+      "candidates": 12
     },
     {
       "name": "영국 The Royal Mint",
       "mode": "공식 도메인 뉴스 검색",
       "ok": true,
-      "candidates": 4
+      "candidates": 3
     },
     {
       "name": "호주 Perth Mint",
@@ -66,7 +66,65 @@
   ],
   "articles": [
     {
-      "title": "미국 조폐국 주간 판매 동향: 로빈 동전 및 메달 출시, 은화 반등",
+      "title": "미국 조폐국, 17온스 트럼프 기념 금화 경매 진행",
+      "originalTitle": "US Mint’s 17-Ounce $2,026 Trump Gold Coins Head to Auction",
+      "url": "https://www.coinnews.net/2026/12/11/us-mints-17-ounce-2026-trump-gold-coins-head-to-auction/",
+      "published": "2026-12-11T15:20:08.000Z",
+      "publisher": "CoinNews.net",
+      "sourceName": "CoinNews.net",
+      "collectionMode": "직접 RSS",
+      "category": "신제품·발행",
+      "summary": "미국 건국 250주년을 기념하여 미국 조폐국이 도널드 트럼프 대통령을 주제로 한 17온스 상당의 대형 금화 47개를 발행했습니다. 해당 주화는 2,026달러 액면가를 지니며 지름은 3인치에 달합니다. 모든 물량은 스택스 바워스 갤러리를 통해 경매에 부쳐질 예정입니다.",
+      "summaryBasis": "RSS 제목·발췌",
+      "imageUrl": "https://www.coinnews.net/wp-content/uploads/2026/12/2026-President-Donald-J-Trump-24-Karat-3-inch-Gold-Coin-Stacks-Lot-10001.jpg",
+      "keywords": [
+        "미국 조폐국",
+        "트럼프 금화",
+        "기념주화"
+      ],
+      "figures": [
+        {
+          "label": "발행량",
+          "value": "47개"
+        },
+        {
+          "label": "중량",
+          "value": "17온스"
+        }
+      ],
+      "country": "미국",
+      "metal": "금",
+      "coinType": "기념주화"
+    },
+    {
+      "title": "영국 왕립 조폐국, 생일 기념 5g 금 불리온 바 출시",
+      "originalTitle": "Happy Birthday 5g Gold Bullion Minted Bar - The Royal Mint",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbDc1Ri1iWHk0UEhhSnV0UU9ONEZ2TUdXU28tOHI1dHBKUWtieWNuZGFQTmMta2FiX3BNLTVVdEhLTUVLUEptOWhnOUF4VEJPcHg0eVlFc2ttY3A5dDVQbmNNZEJJQkVMRUVfUWhQc2dhTUotd2JFX0o4bXZYWF95aTVjTnlIa0lRUEluNHpTYkM4TEt5RWlwOHNnc25jdi1JQy1lWjFZallEOVBZV3d1Q3BhbTVkWDZfRFRZb2poeU5yLTN0WFJzQTBwMWYtUEE5dm1oYWhHMnM?oc=5",
+      "published": "2026-12-11T10:05:32.000Z",
+      "publisher": "The Royal Mint",
+      "sourceName": "영국 The Royal Mint",
+      "collectionMode": "공식 도메인 뉴스 검색",
+      "category": "신제품·발행",
+      "summary": "영국 왕립 조폐국에서 생일 축하를 테마로 한 5g 금 불리온 바를 출시했습니다. 투자 및 선물용으로 적합한 해당 제품의 상세 정보는 공식 홈페이지에서 확인 가능합니다.",
+      "summaryBasis": "RSS 제목·발췌",
+      "imageUrl": "",
+      "keywords": [
+        "영국 왕립 조폐국",
+        "금 불리온",
+        "생일 기념"
+      ],
+      "figures": [
+        {
+          "label": "중량",
+          "value": "5g"
+        }
+      ],
+      "country": "영국",
+      "metal": "금",
+      "coinType": "불리온"
+    },
+    {
+      "title": "미국 조폐국 주간 판매 동향: 로빈 기념주화 및 메달 출시",
       "originalTitle": "US Mint Sales: Robin Coin & Medals Debut, Silver Dollars Rebound",
       "url": "https://www.coinnews.net/2026/12/09/us-mint-sales-robin-debuts/",
       "published": "2026-12-09T22:00:49.000Z",
@@ -74,21 +132,111 @@
       "sourceName": "CoinNews.net",
       "collectionMode": "직접 RSS",
       "category": "판매·수요",
-      "summary": "미국 조폐국(US Mint)의 최신 주간 판매 보고서에 따르면, 배트맨의 조수 로빈을 특징으로 한 새로운 1온스 은 메달이 판매를 주도한 반면 함께 출시된 2.5온스 은 메달과 금화는 코믹 아트 시리즈 중 가장 부진한 데뷔를 기록했다. 한편 2026년 프루프 세트와 2026-W 프루프 아메리칸 실버 이글 등의 판매는 가속화되었다. 세부적인 발행량이나 수치 정보는 원문 확인이 필요하다.",
+      "summary": "미국 조폐국이 코믹 아트 시리즈의 일환으로 로빈 기념주화와 메달을 출시했습니다. 1온스 은 메달이 판매를 주도했으나, 2.5온스 은 메달과 금화는 시리즈 내에서 다소 저조한 초기 판매량을 기록했습니다. 한편 2026년 프루프 세트와 실버 이글의 판매는 가속화되었습니다.",
       "summaryBasis": "RSS 제목·발췌",
       "imageUrl": "https://www.coinnews.net/wp-content/uploads/2026/12/CoinNews-photo-2026-Comic-Art-Robin-1oz-Silver-Medals.jpg",
       "keywords": [
         "미국 조폐국",
-        "로빈 메달",
-        "판매 동향"
+        "판매 동향",
+        "로빈 기념주화"
       ],
-      "figures": [],
+      "figures": [
+        {
+          "label": "중량",
+          "value": "1온스(은 메달)"
+        },
+        {
+          "label": "중량",
+          "value": "2.5온스(은 메달)"
+        }
+      ],
       "country": "미국",
+      "metal": "",
+      "coinType": "기념주화"
+    },
+    {
+      "title": "캐나다 왕립 조폐국, 의회 도서관 150주년 기념 은화 발행",
+      "originalTitle": "150th Anniversary of the Library of Parliament – 1 oz. Fine Silver Coin - Royal Canadian Mint",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOb2ZlUHdRU2RkZ2xUcFhBa2x1aVc1Y2RJcHNkSzBQYmMtS2xTWXBEODQ2SkhKOHJCNzEzRkdvcl9fYjVCMkpxaUxTOEgtbUxKUGJxS1c1NkpLNkZnU2kyUGx2dVBPbFRvVTZVYkdDZ28tYzNHNlo3NFlFMGw4UURzZlB2bWhyOV9nbG5zRVdIeU4xYUhZOENLc1dLbVNzLUNycHVrNEdXdVc3d0k?oc=5",
+      "published": "2026-12-08T18:31:02.000Z",
+      "publisher": "Royal Canadian Mint",
+      "sourceName": "캐나다 Royal Canadian Mint",
+      "collectionMode": "공식 도메인 뉴스 검색",
+      "category": "신제품·발행",
+      "summary": "캐나다 왕립 조폐국이 의회 도서관 설립 150주년을 기념하는 1온스 순은 기념주화를 발행했습니다. 해당 제품의 디자인과 사양은 캐나다 왕립 조폐국 공식 채널에서 확인할 수 있습니다.",
+      "summaryBasis": "RSS 제목·발췌",
+      "imageUrl": "",
+      "keywords": [
+        "캐나다 왕립 조폐국",
+        "기념주화",
+        "은화"
+      ],
+      "figures": [
+        {
+          "label": "중량",
+          "value": "1온스"
+        }
+      ],
+      "country": "캐나다",
       "metal": "은",
       "coinType": "기념주화"
     },
     {
-      "title": "미국 조폐국, 코믹 아트 컬렉션에 로빈 금화 및 은 메달 추가",
+      "title": "캐나다 왕립 조폐국, 2027년형 메이플 리프 0.5g 금화 출시",
+      "originalTitle": "Iconic Maple Leaf – 0.5g Pure Gold Coin (2027) - Royal Canadian Mint",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdVIyQlhuRHVERVRSVlNGN2wyeEh1UWVVaXV4d05lWXBpcFU1RE9ZblJKd2trb2F6QjF4ckZqRk94X0M0eVZrZFR6bm9aS256LWduVkM0dmZOSHE1cHRVN2k2Z2ltbTBQRlJ5aEFFTl9SbGI2S2Zpb3ExVmJNM2N4cDdfUjh1eVFyZ2dXVDU2NFE?oc=5",
+      "published": "2026-12-06T12:26:37.000Z",
+      "publisher": "Royal Canadian Mint",
+      "sourceName": "캐나다 Royal Canadian Mint",
+      "collectionMode": "공식 도메인 뉴스 검색",
+      "category": "신제품·발행",
+      "summary": "캐나다 왕립 조폐국이 2027년형 아이코닉 메이플 리프 0.5g 순금 주화를 출시했습니다. 해당 제품의 상세 정보는 캐나다 왕립 조폐국 공식 홈페이지를 통해 확인 가능합니다.",
+      "summaryBasis": "RSS 제목·발췌",
+      "imageUrl": "",
+      "keywords": [
+        "캐나다 왕립 조폐국",
+        "메이플 리프",
+        "금화"
+      ],
+      "figures": [
+        {
+          "label": "중량",
+          "value": "0.5g"
+        }
+      ],
+      "country": "캐나다",
+      "metal": "금",
+      "coinType": "기념주화"
+    },
+    {
+      "title": "캐나다 왕립 조폐국, 2027년 염소의 해 프리비 마크 은화 출시",
+      "originalTitle": "2027 Treasured Silver Maple Leaf: Year of the Goat Privy Mark - 1 oz. 99.99% Pure Silver Coin (Premium Bullion) - Royal Canadian Mint",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQOW0wLUt0V3NEcldTNzEwNHpuZ1JXdU10LUEwWW84YkVQOE1GVUtmMTVpTlU3Z0pSalBVam1GSDZtOWlkRVVwR0lXT3VVc1dBbGhJZmRjTXlfLVRKbnk1ejNYdjdhMy04WFR0NzJrVlpOZm5QaVFVal9SVlVuTGkxMVpSMFhVcWJGUU9Fa2htZHlOWm8tOUpLNFNnRGc0T1Q1eElYQmxRd0N0cTYxeXpHTW1WQWRxTnVhYnBnakFkRzBqejlmNldQN3diZjFzOVRDWmZQQzVZWQ?oc=5",
+      "published": "2026-12-06T09:24:22.000Z",
+      "publisher": "Royal Canadian Mint",
+      "sourceName": "캐나다 Royal Canadian Mint",
+      "collectionMode": "공식 도메인 뉴스 검색",
+      "category": "신제품·발행",
+      "summary": "캐나다 왕립 조폐국이 2027년 염소의 해를 기념하는 프리비 마크가 포함된 1온스 순은 프리미엄 불리온 주화를 출시했습니다. 제품의 상세 사양은 캐나다 왕립 조폐국 공식 홈페이지에서 확인 가능합니다.",
+      "summaryBasis": "RSS 제목·발췌",
+      "imageUrl": "",
+      "keywords": [
+        "캐나다 왕립 조폐국",
+        "은화",
+        "염소의 해"
+      ],
+      "figures": [
+        {
+          "label": "중량",
+          "value": "1온스"
+        }
+      ],
+      "country": "캐나다",
+      "metal": "은",
+      "coinType": "불리온"
+    },
+    {
+      "title": "미국 조폐국, 코믹 아트 시리즈 '로빈' 금화 및 은 메달 출시",
       "originalTitle": "Robin Swings Onto U.S. Mint Gold Coin and Silver Medals",
       "url": "https://www.coinnews.net/2026/12/03/robin-swings-onto-u-s-mint-gold-coin-and-silver-medals/",
       "published": "2026-12-03T14:32:36.000Z",
@@ -96,22 +244,75 @@
       "sourceName": "CoinNews.net",
       "collectionMode": "직접 RSS",
       "category": "신제품·발행",
-      "summary": "미국 조폐국이 코믹 아트 컬렉션의 다섯 번째 시리즈로 배트맨의 조수 로빈을 담은 제품들을 새롭게 선보였다. 이번 라인업에는 0.5온스 24K 50달러 프루프 금화와 .999 순도의 2.5온스 및 1온스 은 메달이 포함된다. 주문은 미 동부 시간 기준 정오에 시작되었다. 세부 수치는 원문 확인이 필요하다.",
+      "summary": "미국 조폐국이 코믹 아트 시리즈의 다섯 번째 제품으로 로빈을 주제로 한 0.5온스 24K 50달러 금화와 1온스 및 2.5온스 은 메달을 출시했습니다. 해당 제품들은 오늘부터 주문이 가능하며 상세 사양은 공식 홈페이지에서 확인할 수 있습니다.",
       "summaryBasis": "RSS 제목·발췌",
       "imageUrl": "https://www.coinnews.net/wp-content/uploads/2026/12/2026-Comic-Art-Robin-Gold-Coin-and-Silver-Medal-bg.jpg",
       "keywords": [
         "미국 조폐국",
-        "로빈 금화",
-        "코믹 아트"
+        "로빈",
+        "기념주화"
       ],
       "figures": [
         {
           "label": "중량",
-          "value": "0.5온스"
+          "value": "0.5온스(금화)"
         },
         {
+          "label": "중량",
+          "value": "1온스(은 메달)"
+        },
+        {
+          "label": "중량",
+          "value": "2.5온스(은 메달)"
+        }
+      ],
+      "country": "미국",
+      "metal": "",
+      "coinType": "기념주화"
+    },
+    {
+      "title": "미국 조폐국, 2027년 워킹 독(Working Dogs) 기념주화 출시",
+      "originalTitle": "Shop 2027 Working Dogs Commemorative Coin - U.S. Mint (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1IU0ljei1IR1BzWDhyNGM3d3RYZGozcDNJNWgxR0FwRWU4eGx3eDh6MUhDdHFtOEtlUTNreGRrY1lWQVMxSTFxQWxqR1BvQzh6VVZXTXMzRnhrcUJqeXgwRERWby0tRE5rTnJaNQ?oc=5",
+      "published": "2026-11-22T20:16:07.000Z",
+      "publisher": "U.S. Mint (.gov)",
+      "sourceName": "미국 U.S. Mint",
+      "collectionMode": "공식 도메인 뉴스 검색",
+      "category": "신제품·발행",
+      "summary": "미국 조폐국에서 2027년형 워킹 독 기념주화를 출시했습니다. 제품에 대한 상세 사양 및 구매 정보는 미국 조폐국 공식 홈페이지를 통해 확인할 수 있습니다.",
+      "summaryBasis": "RSS 제목·발췌",
+      "imageUrl": "",
+      "keywords": [
+        "미국 조폐국",
+        "기념주화",
+        "워킹 독"
+      ],
+      "figures": [],
+      "country": "미국",
+      "metal": "",
+      "coinType": "기념주화"
+    },
+    {
+      "title": "미국 조폐국, 2027년 워킹 독 5달러 기념 금화 출시",
+      "originalTitle": "Shop 2027 Working Dogs Commemorative Coin - $5 Dollar - U.S. Mint (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBaWTVEaHNmRXk2RGVOQjN6bUV2OG9fOU9rUU1lX0Fsd1NQTXp1NEFrbXNoQmlMZW9paVV6cHFnMnVFcUpROWxlb1lFUHJQSVBnZk9qSEI2OTNDX0ZlNTB6bzJCQkxzbERWWmw1SlQ0UUhOblZKSlhF?oc=5",
+      "published": "2026-11-21T20:35:54.000Z",
+      "publisher": "U.S. Mint (.gov)",
+      "sourceName": "미국 U.S. Mint",
+      "collectionMode": "공식 도메인 뉴스 검색",
+      "category": "신제품·발행",
+      "summary": "미국 조폐국에서 2027년형 워킹 독 시리즈의 5달러 액면가 기념 금화를 출시했습니다. 제품 구매 및 상세 사양은 미국 조폐국 공식 홈페이지에서 확인할 수 있습니다.",
+      "summaryBasis": "RSS 제목·발췌",
+      "imageUrl": "",
+      "keywords": [
+        "미국 조폐국",
+        "기념주화",
+        "워킹 독"
+      ],
+      "figures": [
+        {
           "label": "액면가",
-          "value": "$50"
+          "value": "5달러"
         }
       ],
       "country": "미국",
@@ -119,35 +320,138 @@
       "coinType": "기념주화"
     },
     {
-      "title": "미국 조폐국 판매: 트럼프 금화 데뷔 및 1달러 주화 1,400만 개 돌파",
-      "originalTitle": "US Mint Sales: Trump Gold Coin Debuts, $1s Top 14 Million",
-      "url": "https://www.coinnews.net/2026/11/25/mint-sales-trump-gold-coin-debuts/",
-      "published": "2026-11-26T03:16:12.000Z",
-      "publisher": "CoinNews.net",
-      "sourceName": "CoinNews.net",
-      "collectionMode": "직접 RSS",
-      "category": "판매·수요",
-      "summary": "미국 조폐국의 최근 주간 판매 보고서에 따르면 허버트 후버 대통령 은 메달이 순위 1위를 차지했으며 2026-W 250달러 프루프 도널드 J. 트럼프 금화가 그 뒤를 이어 데뷔했다. 또한 트럼프 1달러 주화 1,000개들이 백의 출시로 인해 해당 1달러 주화의 누적 판매량이 1,400만 개를 넘어섰다. 세부적인 주조량이나 발행 한도에 대한 정보는 원문 확인이 필요하다.",
+      "title": "영국 왕립 조폐국, 브리타니아 앤 리버티 1온스 금 불리온 바 출시",
+      "originalTitle": "Britannia and Liberty 1oz Gold Bullion Bar - The Royal Mint",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQeXBlSmR3SE1vTHphdmVKSC1Xb0JuM0syd1QyZVdUM3NHeGRlYkFwQVRIUXNWRFpVTTAzVVNMUHYwSXpUVmRaYlBxTE8xcVUwd0dSeldzSFRlbnhIWjdVcUhhRWg1SWFOVUdxa3BxRzNoRnM2TWN2MzNoNU9aSlJ2a2Nxei1fVmhrcVRfSUdPdzVjb29maXY1MlRET1F3Nm5MeERjbUdoQzhROGhmZFh6U0FaZnMtTkRhVmt5ZnRYNzlZRDRYd0RNTXJ2R19mT3VDTWkxdzhua0Y4WGV5UXY4ZnFKSm5tbzdmMmVRSTVwUG9iQkYzaUE?oc=5",
+      "published": "2026-11-15T23:49:12.000Z",
+      "publisher": "The Royal Mint",
+      "sourceName": "영국 The Royal Mint",
+      "collectionMode": "공식 도메인 뉴스 검색",
+      "category": "신제품·발행",
+      "summary": "영국 왕립 조폐국에서 브리타니아 앤 리버티 디자인의 1온스 금 불리온 바를 새롭게 출시했습니다. 투자용 제품으로 상세 사양은 공식 홈페이지에서 확인할 수 있습니다.",
       "summaryBasis": "RSS 제목·발췌",
-      "imageUrl": "https://www.coinnews.net/wp-content/uploads/2026/11/1776-2026-President-Donald-J-Trump-1-Coins-CoinNews-Photo.jpg",
+      "imageUrl": "",
       "keywords": [
-        "미국 조폐국",
-        "트럼프 금화",
-        "판매량"
+        "영국 왕립 조폐국",
+        "금 불리온",
+        "브리타니아"
       ],
       "figures": [
         {
-          "label": "누적 판매량",
-          "value": "1,400만 개 이상"
-        },
-        {
-          "label": "액면가",
-          "value": "$250"
+          "label": "중량",
+          "value": "1온스"
         }
       ],
-      "country": "미국",
+      "country": "영국",
       "metal": "금",
-      "coinType": "기념주화"
+      "coinType": "불리온"
+    },
+    {
+      "title": "영국 왕립 조폐국, 2027년 브리타니아 1온스 금 불리온 10개 튜브 출시",
+      "originalTitle": "Britannia 2027 1oz Gold Bullion Ten-Coin Tube - The Royal Mint",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOQW1vaS05T3hyNnl3SFZDeUtHMEJPd1FwY0R3N2xETXBUWFhBcTFOMlpwSWV6S1pCOWJyOFhPRHpMaDdBWFpXZ096NTRXYVZoaXlQbmFmb1d0UHJsR3ZVY205MWZ2OTcxTHQ3WWZDbUczZ2hVOGpmSG8zN0JGZkQtaGl1QkV6eTN0QkdjVWRBN0gwbnRzc1g4NEt2MzNWQ3dPNFhVWjd5bkRQUmptNHlDbHZnTjNuTzIxLWY4Q3dpdTgtdV8teHZoRVZWM1Y4NV9ROEczSWlQQXlMTzBnRWhKNXBmeWg?oc=5",
+      "published": "2026-11-15T14:58:29.000Z",
+      "publisher": "The Royal Mint",
+      "sourceName": "영국 The Royal Mint",
+      "collectionMode": "공식 도메인 뉴스 검색",
+      "category": "신제품·발행",
+      "summary": "영국 왕립 조폐국에서 2027년형 브리타니아 1온스 금 불리온 주화 10개를 포함한 튜브 패키지를 출시했습니다. 투자용 제품으로 상세 정보는 공식 홈페이지에서 확인할 수 있습니다.",
+      "summaryBasis": "RSS 제목·발췌",
+      "imageUrl": "",
+      "keywords": [
+        "영국 왕립 조폐국",
+        "브리타니아",
+        "금 불리온"
+      ],
+      "figures": [
+        {
+          "label": "수량",
+          "value": "10개"
+        },
+        {
+          "label": "중량",
+          "value": "1온스(개당)"
+        }
+      ],
+      "country": "영국",
+      "metal": "금",
+      "coinType": "불리온"
+    },
+    {
+      "title": "2027년 주화 및 불리온 판매세 면제 혜택 종료 위기",
+      "originalTitle": "Coin/Bullion Sales Tax Exemptions at Risk In 2027 - Numismatic News",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOY0MzR0FzazJQckszTWNNa3BLREZBRzdqR3l6QVdVc3RWdmlfY0RPNGxQWEw1M2ZwWDJwUkdhaUZheU85Tm1Zd3BBRnVOakRHUGxnQmg2QnlqVC11djNfc3NCRkVRUDlMQ1BtVjBaMnNmZjdFU1pYU2htNFA0bFExa2tMTUFncTg?oc=5",
+      "published": "2026-11-13T08:00:00.000Z",
+      "publisher": "Numismatic News",
+      "sourceName": "Numismatic News / World Coin News",
+      "collectionMode": "전문매체 뉴스 검색",
+      "category": "제도·정책",
+      "summary": "주화 및 불리온 제품에 적용되던 판매세 면제 혜택이 2027년에 종료될 위험에 처해 있습니다. 관련 제도 변화가 수집가와 투자 시장에 미칠 영향에 대해 세부 내용은 원문 확인이 필요합니다.",
+      "summaryBasis": "RSS 제목·발췌",
+      "imageUrl": "",
+      "keywords": [
+        "판매세",
+        "면제",
+        "제도"
+      ],
+      "figures": [],
+      "country": "",
+      "metal": "",
+      "coinType": "불리온"
+    },
+    {
+      "title": "퍼스 조폐국, 2027년형 캥거루 1/2온스 금 불리온 주화 출시",
+      "originalTitle": "Kangaroo 2027 1/2oz Gold Bullion Coin - The Perth Mint",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNV3ZnY3B3VzVXdDliRzA5T1ZCMlRPcVprUmF2WWlpWFNTT2Z2V2M1STRqTGtUanNYUmtsSDlJNEFKT2FGV2pQZG13d2FwZmNvYzBRY2lLVHZjeHVEbkQyLWFmemg4VGNtX3NoTEk2blFMQWpLRkVjaXZhd2ZlTTFUYVA1ZmpmSmRsWmtwV3Y0ZUdfM0tzWGNRV3IxaFRwXzBGNDY5Zw?oc=5",
+      "published": "2026-11-10T21:59:27.000Z",
+      "publisher": "The Perth Mint",
+      "sourceName": "호주 Perth Mint",
+      "collectionMode": "공식 도메인 뉴스 검색",
+      "category": "신제품·발행",
+      "summary": "호주 퍼스 조폐국이 2027년형 캥거루 1/2온스 금 불리온 주화를 새롭게 선보였습니다. 해당 제품은 투자용 불리온으로 발행되었으며 상세 사양은 원문을 참조하시기 바랍니다.",
+      "summaryBasis": "RSS 제목·발췌",
+      "imageUrl": "",
+      "keywords": [
+        "퍼스 조폐국",
+        "캥거루",
+        "금 불리온"
+      ],
+      "figures": [
+        {
+          "label": "중량",
+          "value": "1/2온스"
+        }
+      ],
+      "country": "호주",
+      "metal": "금",
+      "coinType": "불리온"
+    },
+    {
+      "title": "퍼스 조폐국, 2027년형 캥거루 1온스 금 불리온 주화 출시",
+      "originalTitle": "Kangaroo 2027 1oz Gold Bullion Coin - The Perth Mint",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMGIyZXFSWTBGYmFuUFpPcy1FZ0E0eC0xczU5UUNJZHZrc25UQ290TS1ycEdiRnpYRnp4Ymhld2tkTmxYajExX2QtQzJoYWJRTk5zSDBMSHdndFVEX0Z1R0JlazJUcWVJbkhMNW5pS01nV05sZjFfRUZfbnRRQ1ppU0RfS1BtRUZ3a2xVN2tZdVdlcDdWVDVud3hzMm9hSDBudmc?oc=5",
+      "published": "2026-11-10T07:15:15.000Z",
+      "publisher": "The Perth Mint",
+      "sourceName": "호주 Perth Mint",
+      "collectionMode": "공식 도메인 뉴스 검색",
+      "category": "신제품·발행",
+      "summary": "호주 퍼스 조폐국이 2027년형 캥거루 1온스 금 불리온 주화를 출시했습니다. 해당 제품은 투자용으로 발행되었으며 상세 정보는 공식 홈페이지를 참조하시기 바랍니다.",
+      "summaryBasis": "RSS 제목·발췌",
+      "imageUrl": "",
+      "keywords": [
+        "퍼스 조폐국",
+        "캥거루",
+        "금 불리온"
+      ],
+      "figures": [
+        {
+          "label": "중량",
+          "value": "1온스"
+        }
+      ],
+      "country": "호주",
+      "metal": "금",
+      "coinType": "불리온"
     }
   ]
 }
