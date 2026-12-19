@@ -1,11 +1,7 @@
 {
-  "generatedAt": "2026-12-18T02:32:00.421Z",
+  "generatedAt": "2026-12-19T02:23:50.779Z",
   "demo": false,
-  "errors": [
-    "미국 U.S. Mint: HTTP 429",
-    "호주 Perth Mint: HTTP 429",
-    "PCGS News: HTTP 429"
-  ],
+  "errors": [],
   "sources": [
     {
       "name": "CoinWeek",
@@ -40,78 +36,73 @@
     {
       "name": "PCGS News",
       "mode": "전문매체 뉴스 검색",
-      "ok": false,
-      "error": "HTTP 429"
+      "ok": true,
+      "candidates": 4
     },
     {
       "name": "미국 U.S. Mint",
       "mode": "공식 도메인 뉴스 검색",
-      "ok": false,
-      "error": "HTTP 429"
+      "ok": true,
+      "candidates": 2
     },
     {
       "name": "캐나다 Royal Canadian Mint",
       "mode": "공식 도메인 뉴스 검색",
       "ok": true,
-      "candidates": 17
+      "candidates": 14
     },
     {
       "name": "영국 The Royal Mint",
       "mode": "공식 도메인 뉴스 검색",
       "ok": true,
-      "candidates": 5
+      "candidates": 6
     },
     {
       "name": "호주 Perth Mint",
       "mode": "공식 도메인 뉴스 검색",
-      "ok": false,
-      "error": "HTTP 429"
+      "ok": true,
+      "candidates": 7
     }
   ],
   "articles": [
     {
-      "title": "사자와 독수리 2027 1온스 금 불리온 주화 - 영국 왕립 조폐국",
-      "originalTitle": "The Lion and The Eagle 2027 1oz Gold Bullion Coin - The Royal Mint",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbTFycFUzdlkxX01nbTdMZVFhSEtBTTk2Z2lwUTdKZnRkczZnVFNaeE50RWFzNVVRdjdlZFlPODByVjBRQkV1V3BWdmhmY0wwWTYwNGl6Q0puMFJud0ljVk00Y0VkUUVOLUhqVm01clRKbGEwUHVWY0ZkWEkyNFV4ZWt6ZHNwR3dmOHg1bHFqR29IRGluNXNYRVBZUklxNjk5T094am5hbXQ3NjJtZjhuQXphR3lqTEZZbk5rTVBB?oc=5",
-      "published": "2026-12-17T09:46:26.000Z",
+      "title": "영국 왕립 조폐국, 2027년 실버 프루프 피에포트 기념주화 세트 출시",
+      "originalTitle": "The 2027 United Kingdom Silver Proof Piedfort Commemorative Coin Set - The Royal Mint",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYXVHZV90WDhqSFlhMEZBeXBDa1RjMm5VOUU5cDVfUk5NdE43OVV1VXNFU29GVDNYR01jcjBZZG5yVi1OQmQtdW9MYUlQM0JvcXpHMVlWQjZyanhyQXN3alJUS1I0a19ISE5MVGxGYWNzZXNURVo5dHhzNDY4UXpUQnpoUER1NXZNS1FNUEwxOEtzVGh1VlU0SUpRcjEyT0FncUNkNmg3dE5QNmVNVV9NR3VFLWQzMDBLOFpKSGtSc2JWdw?oc=5",
+      "published": "2026-12-18T19:01:01.000Z",
       "publisher": "The Royal Mint",
       "sourceName": "영국 The Royal Mint",
       "collectionMode": "공식 도메인 뉴스 검색",
       "category": "신제품·발행",
-      "summary": "영국 왕립 조폐국에서 출시한 2027년형 1온스 금 불리온 주화입니다. 사자와 독수리를 주제로 디자인되었으며 투자용으로 발행되었습니다.",
+      "summary": "영국 왕립 조폐국이 2027년형 실버 프루프 피에포트 기념주화 세트를 공개했습니다. 해당 세트의 구성 및 상세 정보는 공식 판매처를 통해 확인 가능합니다.",
       "summaryBasis": "RSS 제목·발췌",
       "imageUrl": "",
       "keywords": [
         "영국 왕립 조폐국",
-        "금 불리온",
-        "사자와 독수리"
+        "프루프",
+        "기념주화"
       ],
-      "figures": [
-        {
-          "label": "중량",
-          "value": "1온스"
-        }
-      ],
+      "figures": [],
       "country": "영국",
-      "metal": "금",
-      "coinType": "불리온"
+      "metal": "은",
+      "coinType": "기념주화"
     },
     {
-      "title": "2027 영국 금 프루프 기념주화 세트 - 영국 왕립 조폐국",
+      "title": "영국 왕립 조폐국, 2027년 골드 프루프 기념주화 세트 출시",
       "originalTitle": "The 2027 United Kingdom Gold Proof Commemorative Coin Set - The Royal Mint",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb01YdXVzT3haVEp6SzQ4WW9RWS1pTlhUUGVGdXRYNEl1cTBrVjlRdXZ0NXhRN3FETGYwNW14YzhmdXF4V0JqMlJhX2tqZzRvV2I4VDB1ZTBBYnMtYUZRYlp6aFJ1NlB3alZjdGtNSVB2dko4QTAydlBHdFRjZnZZSjlxcllDQndJaUJhOFMwRkRENGFVZzhaU0p2VUJ0TnIxR0RZcG5JNnd4WUhteHhYdlExVQ?oc=5",
-      "published": "2026-12-17T04:34:26.000Z",
+      "published": "2026-12-18T15:49:17.000Z",
       "publisher": "The Royal Mint",
       "sourceName": "영국 The Royal Mint",
       "collectionMode": "공식 도메인 뉴스 검색",
       "category": "신제품·발행",
-      "summary": "영국 왕립 조폐국에서 2027년형 금 프루프 기념주화 세트를 출시했습니다. 수집가를 위한 한정판 세트로 상세 사양은 원문 확인이 필요합니다.",
+      "summary": "영국 왕립 조폐국이 2027년형 골드 프루프 기념주화 세트를 새롭게 출시했습니다. 제품 구성 및 구매 관련 세부 사항은 조폐국 홈페이지에서 확인 가능합니다.",
       "summaryBasis": "RSS 제목·발췌",
       "imageUrl": "",
       "keywords": [
         "영국 왕립 조폐국",
-        "금 프루프",
-        "기념주화 세트"
+        "프루프",
+        "기념주화"
       ],
       "figures": [],
       "country": "영국",
@@ -119,20 +110,42 @@
       "coinType": "기념주화"
     },
     {
-      "title": "판다 - 2026 순은 주화 - 캐나다 왕립 조폐국",
-      "originalTitle": "Panda - 2026 Fine Silver Coin - The Royal Canadian Mint",
+      "title": "미국 조폐국, 2027년 워킹 독(Working Dogs) 기념주화 출시",
+      "originalTitle": "Shop 2027 Working Dogs Commemorative Coin - U.S. Mint (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9hYmw1X1ZaalZTNm5KLUF5ajRQdEpHNTUwZE9wNUsxSC1UaG1vNWVRWXV5TDZyNm9vWHRkV3I0dVlVU3JrRFBOQllnOXpBR3NYajVZemZLT0xMSS1KV1dLR0NsSE51NnZmLWVNVnp5alZBUi1oN1pweFRMMkVtdw?oc=5",
+      "published": "2026-12-18T08:25:44.000Z",
+      "publisher": "U.S. Mint (.gov)",
+      "sourceName": "미국 U.S. Mint",
+      "collectionMode": "공식 도메인 뉴스 검색",
+      "category": "신제품·발행",
+      "summary": "미국 조폐국에서 2027년형 워킹 독 기념주화를 출시했습니다. 해당 제품에 대한 세부 정보는 공식 홈페이지를 통해 확인할 수 있습니다.",
+      "summaryBasis": "RSS 제목·발췌",
+      "imageUrl": "",
+      "keywords": [
+        "미국 조폐국",
+        "기념주화",
+        "워킹독"
+      ],
+      "figures": [],
+      "country": "미국",
+      "metal": "",
+      "coinType": "기념주화"
+    },
+    {
+      "title": "캐나다 왕립 조폐국, 2026년 판다 순은화 출시",
+      "originalTitle": "Panda - 2026 Fine Silver Coin - Royal Canadian Mint",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Cb1RwVWFIVUdLbDVvdnNiMmhiX1dXY0RDdE9aM0I4RGp0VFdHNlVZV1JXNnZmMEdlZ3BwSmQ1amw3LUNlcE1Gbi1LM0FqdDY1dVpGNHZ1QW5tY2JfYy1nOEpISUxfNk1BNkljdDhxMGhaQ2c5?oc=5",
       "published": "2026-12-16T14:47:39.000Z",
-      "publisher": "The Royal Canadian Mint",
+      "publisher": "Royal Canadian Mint",
       "sourceName": "캐나다 Royal Canadian Mint",
       "collectionMode": "공식 도메인 뉴스 검색",
       "category": "신제품·발행",
-      "summary": "캐나다 왕립 조폐국에서 발행한 2026년형 판다 테마의 순은 주화 신제품입니다. 해당 제품의 상세 사양 및 발행 정보는 원문 확인이 필요합니다.",
+      "summary": "캐나다 왕립 조폐국에서 2026년형 판다 디자인의 순은화를 새롭게 출시했습니다. 제품의 상세 사양 및 구매 정보는 조폐국 웹사이트에서 확인이 필요합니다.",
       "summaryBasis": "RSS 제목·발췌",
       "imageUrl": "",
       "keywords": [
         "캐나다 왕립 조폐국",
-        "순은 주화",
+        "순은화",
         "판다"
       ],
       "figures": [],
@@ -141,7 +154,7 @@
       "coinType": "기념주화"
     },
     {
-      "title": "어린 왕자 - 2026 순은 주화 - 캐나다 왕립 조폐국",
+      "title": "캐나다 왕립 조폐국, '어린 왕자' 2026년 순은화 출시",
       "originalTitle": "The Little Prince - 2026 Fine Silver Coin - The Royal Canadian Mint",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVTVhSWdmWUlzLVRDQXUyOV9WR09FemdwazZpNy10T0psSF9NbkRtZmtweTZZOGd0UXgyenN1aXE3bkg0VmJXU2xBMGh5dkdsWjk4RzVvT2hOT1kwODBNdFc4VXpIRG9USjRjS2paZ2l4S2tqZDVydVQ1WkkwblVBbTJ2RlpFNUNVZ3BZbzNiNGJPTTA?oc=5",
       "published": "2026-12-16T14:27:01.000Z",
@@ -149,13 +162,13 @@
       "sourceName": "캐나다 Royal Canadian Mint",
       "collectionMode": "공식 도메인 뉴스 검색",
       "category": "신제품·발행",
-      "summary": "캐나다 왕립 조폐국에서 발행한 2026년형 어린 왕자 테마의 순은 주화입니다. 제품의 상세 정보는 원문 확인이 필요합니다.",
+      "summary": "캐나다 왕립 조폐국에서 '어린 왕자'를 테마로 한 2026년형 순은 기념주화를 출시했습니다. 제품의 상세 정보는 조폐국 공식 채널을 통해 확인할 수 있습니다.",
       "summaryBasis": "RSS 제목·발췌",
       "imageUrl": "",
       "keywords": [
         "캐나다 왕립 조폐국",
-        "순은 주화",
-        "어린 왕자"
+        "순은화",
+        "어린왕자"
       ],
       "figures": [],
       "country": "캐나다",
@@ -163,7 +176,77 @@
       "coinType": "기념주화"
     },
     {
-      "title": "미국 조폐국 판매: 20주년 기념 표식 아메리칸 골드 버팔로 주화 매진",
+      "title": "미국 조폐국, 트럼프 기념 금화 47개 756만 달러에 낙찰",
+      "originalTitle": "US Mint’s 17-Ounce Trump Gold Coins Bring $7.57 Million",
+      "url": "https://www.coinnews.net/2026/12/16/17-ounce-trump-gold-coins-bring-7-57-million/",
+      "published": "2026-12-16T13:00:44.000Z",
+      "publisher": "CoinNews.net",
+      "sourceName": "CoinNews.net",
+      "collectionMode": "직접 RSS",
+      "category": "판매·수요",
+      "summary": "도널드 트럼프 전 대통령을 기념하는 17온스 금화 47개가 경매를 통해 총 756만 5천 달러에 판매되었습니다. 해당 주화의 액면가는 총 9만 5,222달러이며, 낙찰가는 금 함유 가치의 두 배를 상회하는 수준입니다. 각 주화는 3인치 직경에 2,026달러라는 이례적인 액면가를 지니고 있습니다.",
+      "summaryBasis": "RSS 제목·발췌",
+      "imageUrl": "https://www.coinnews.net/wp-content/uploads/2026/12/2026-President-Trump-Gold-Coin-and-Canceled-Dies-Lot-10047.jpg",
+      "keywords": [
+        "트럼프 기념주화",
+        "미국 조폐국",
+        "경매"
+      ],
+      "figures": [
+        {
+          "label": "낙찰 총액",
+          "value": "7,565,000 달러"
+        },
+        {
+          "label": "판매 수량",
+          "value": "47개"
+        },
+        {
+          "label": "액면가 합계",
+          "value": "95,222 달러"
+        }
+      ],
+      "country": "미국",
+      "metal": "금",
+      "coinType": "기념주화"
+    },
+    {
+      "title": "트럼프 기념 금화 47개, 경매서 756만 5천 달러에 낙찰",
+      "originalTitle": "47 Trump Gold Coins Sell for $7.565 Million at Auction",
+      "url": "https://coinweek.com/47-trump-gold-coins-sell-for-7-565-million-at-auction/",
+      "published": "2026-12-16T01:47:53.000Z",
+      "publisher": "CoinWeek",
+      "sourceName": "CoinWeek",
+      "collectionMode": "직접 RSS",
+      "category": "판매·수요",
+      "summary": "스택스 바워스 갤러리 경매에서 트럼프 기념 금화 47개가 총 756만 5천 달러에 낙찰되었습니다. 마지막으로 낙찰된 주화는 주조용 다이와 함께 44만 달러에 거래되었습니다. 해당 주화들의 총 액면가는 9만 5,222달러입니다.",
+      "summaryBasis": "RSS 제목·발췌",
+      "imageUrl": "https://coinweek.com/wp-content/uploads/2026/12/last-Trump-gold-coin-with-dies-x.webp",
+      "keywords": [
+        "트럼프 기념주화",
+        "경매",
+        "낙찰"
+      ],
+      "figures": [
+        {
+          "label": "낙찰 총액",
+          "value": "7,565,000 달러"
+        },
+        {
+          "label": "판매 수량",
+          "value": "47개"
+        },
+        {
+          "label": "최고 낙찰가",
+          "value": "440,000 달러"
+        }
+      ],
+      "country": "미국",
+      "metal": "금",
+      "coinType": "기념주화"
+    },
+    {
+      "title": "미국 조폐국, 2026년형 골드 버팔로 기념주화 조기 매진",
       "originalTitle": "US Mint Sales: Gold Buffalo With 20th Privy Gone in Minutes",
       "url": "https://www.coinnews.net/2026/12/15/mint-sales-gold-buffalo-20th-privy-gone/",
       "published": "2026-12-15T19:01:07.000Z",
@@ -171,13 +254,13 @@
       "sourceName": "CoinNews.net",
       "collectionMode": "직접 RSS",
       "category": "판매·수요",
-      "summary": "2026년형 1/10온스 아메리칸 골드 버팔로 역프루프 주화가 출시 직후 빠르게 매진되었습니다. 총 20,000개 발행 한도 중 18,401개가 판매되어 발행 한도의 92%를 기록했습니다. 해당 제품은 미국 조폐국의 주간 판매량 중 가장 높은 실적을 보였습니다.",
+      "summary": "미국 조폐국이 12월 10일 출시한 2026년형 1/10온스 골드 버팔로 리버스 프루프 주화가 출시 직후 빠르게 매진되었습니다. 총 18,401개가 판매되어 발행 한도의 92%를 기록했습니다. 해당 제품은 600달러에 판매되었으며 최대 발행 한도는 20,000개였습니다.",
       "summaryBasis": "RSS 제목·발췌",
       "imageUrl": "https://www.coinnews.net/wp-content/uploads/2026/10/20th-Anniversary-2026-W-5-Reverse-Proof-American-Gold-Buffalo-bg.jpg",
       "keywords": [
         "미국 조폐국",
         "골드 버팔로",
-        "주화 판매"
+        "매진"
       ],
       "figures": [
         {
@@ -185,11 +268,11 @@
           "value": "18,401개"
         },
         {
-          "label": "발행 한도",
+          "label": "최대 발행 한도",
           "value": "20,000개"
         },
         {
-          "label": "출시 가격",
+          "label": "판매 가격",
           "value": "600달러"
         }
       ],
@@ -198,29 +281,7 @@
       "coinType": "기념주화"
     },
     {
-      "title": "미국 조폐국 판매: 로빈 주화 및 메달 출시, 은화 판매 반등",
-      "originalTitle": "US Mint Sales: Robin Coin & Medals Debut, Silver Dollars Rebound",
-      "url": "https://www.coinnews.net/2026/12/09/us-mint-sales-robin-debuts/",
-      "published": "2026-12-09T22:00:49.000Z",
-      "publisher": "CoinNews.net",
-      "sourceName": "CoinNews.net",
-      "collectionMode": "직접 RSS",
-      "category": "판매·수요",
-      "summary": "미국 조폐국에서 배트맨의 조력자 로빈을 테마로 한 1온스 은 메달을 출시했습니다. 함께 출시된 2.5온스 은 메달과 금화는 코믹 아트 시리즈 중 다소 저조한 초기 판매량을 보였습니다. 한편, 2026년 프루프 세트와 2026-W 프루프 아메리칸 실버 이글의 판매는 가속화되었습니다.",
-      "summaryBasis": "RSS 제목·발췌",
-      "imageUrl": "https://www.coinnews.net/wp-content/uploads/2026/12/CoinNews-photo-2026-Comic-Art-Robin-1oz-Silver-Medals.jpg",
-      "keywords": [
-        "미국 조폐국",
-        "로빈",
-        "은화"
-      ],
-      "figures": [],
-      "country": "미국",
-      "metal": "은",
-      "coinType": "기념주화"
-    },
-    {
-      "title": "디자인 비하인드: 2026년 염소의 해 15달러 순은 주화 - 캐나다 왕립 조폐국",
+      "title": "캐나다 왕립 조폐국, 2027년 염소의 해 15달러 순은화 디자인 공개",
       "originalTitle": "Behind the Design: Lunar Year of the Goat $15 Fine Silver Coin - The Royal Canadian Mint",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQTRMcVZCSkxzdklmemphb1JLTExybVk5VVhPdVMtRngtbERGSFVveGpKTTRqVWhOR0hMVjZHTFExY1FacnhvSklueFotdmZPcjU4d1ZLUGtuUEtiTmpZWHFrT1UxTU9SQ2VxSlYzMjdPR0FqNG1YZXVpYTNYXzBIYURn?oc=5",
       "published": "2026-12-06T08:00:00.000Z",
@@ -228,44 +289,103 @@
       "sourceName": "캐나다 Royal Canadian Mint",
       "collectionMode": "공식 도메인 뉴스 검색",
       "category": "신제품·발행",
-      "summary": "캐나다 왕립 조폐국에서 발행한 2026년 염소의 해 기념 15달러 순은 주화의 디자인 배경을 소개합니다. 상세 사양은 원문 확인이 필요합니다.",
+      "summary": "캐나다 왕립 조폐국이 2027년 염소의 해를 기념하는 15달러 순은화의 디자인을 공개했습니다. 제품의 상세 정보는 조폐국 홈페이지에서 확인 가능합니다.",
       "summaryBasis": "RSS 제목·발췌",
       "imageUrl": "",
       "keywords": [
         "캐나다 왕립 조폐국",
-        "순은 주화",
-        "염소의 해"
+        "염소의해",
+        "순은화"
       ],
-      "figures": [],
+      "figures": [
+        {
+          "label": "액면가",
+          "value": "15달러"
+        }
+      ],
       "country": "캐나다",
       "metal": "은",
       "coinType": "기념주화"
     },
     {
-      "title": "실버 메이플 리프 - 1온스 순은 울트라 하이 릴리프 주화 - 캐나다 왕립 조폐국",
-      "originalTitle": "Silver Maple Leaf – 1 oz. Fine Silver Ultra High Relief Coin - Royal Canadian Mint",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVzVGUGJVclVITi1sendyb1UwSXJiUHdzZUJ4ZnZyUlVwS2R2bFNIUy1SejFsZXQtbXUwQjhnOVc4X3dIbHZCVURPbDlGZUNvUkJpYXdSUjhzOFdlMmZUZnh4aktLcFFaX21ELVE1emMxMTE4Skk1LTlOcjVDVDJ3VGNhclBBdEc2Wlc5TGtZX0g5b2VRSTQtWlpHdWQzd1FaN3REbWJNeGs2TVU?oc=5",
-      "published": "2026-12-06T08:00:00.000Z",
-      "publisher": "Royal Canadian Mint",
-      "sourceName": "캐나다 Royal Canadian Mint",
+      "title": "미국 조폐국, 2027년 워킹 독 5달러 기념주화 판매",
+      "originalTitle": "Shop 2027 Working Dogs Commemorative Coin - $5 Dollar - U.S. Mint (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBaWTVEaHNmRXk2RGVOQjN6bUV2OG9fOU9rUU1lX0Fsd1NQTXp1NEFrbXNoQmlMZW9paVV6cHFnMnVFcUpROWxlb1lFUHJQSVBnZk9qSEI2OTNDX0ZlNTB6bzJCQkxzbERWWmw1SlQ0UUhOblZKSlhF?oc=5",
+      "published": "2026-11-21T20:35:54.000Z",
+      "publisher": "U.S. Mint (.gov)",
+      "sourceName": "미국 U.S. Mint",
       "collectionMode": "공식 도메인 뉴스 검색",
       "category": "신제품·발행",
-      "summary": "캐나다 왕립 조폐국에서 발행한 1온스 순은 울트라 하이 릴리프 주화입니다. 실버 메이플 리프 시리즈의 신제품으로 상세 정보는 원문 확인이 필요합니다.",
+      "summary": "미국 조폐국에서 2027년형 워킹 독 기념주화 5달러 액면가 제품을 판매 중입니다. 상세한 제품 사양은 공식 홈페이지에서 확인이 필요합니다.",
       "summaryBasis": "RSS 제목·발췌",
       "imageUrl": "",
       "keywords": [
-        "캐나다 왕립 조폐국",
-        "순은 주화",
-        "실버 메이플 리프"
+        "미국 조폐국",
+        "기념주화",
+        "워킹독"
+      ],
+      "figures": [
+        {
+          "label": "액면가",
+          "value": "5달러"
+        }
+      ],
+      "country": "미국",
+      "metal": "",
+      "coinType": "기념주화"
+    },
+    {
+      "title": "퍼스 조폐국, 2027년 캥거루 1/2온스 금 불리온 출시",
+      "originalTitle": "Kangaroo 2027 1/2oz Gold Bullion Coin - The Perth Mint",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNV3ZnY3B3VzVXdDliRzA5T1ZCMlRPcVprUmF2WWlpWFNTT2Z2V2M1STRqTGtUanNYUmtsSDlJNEFKT2FGV2pQZG13d2FwZmNvYzBRY2lLVHZjeHVEbkQyLWFmemg4VGNtX3NoTEk2blFMQWpLRkVjaXZhd2ZlTTFUYVA1ZmpmSmRsWmtwV3Y0ZUdfM0tzWGNRV3IxaFRwXzBGNDY5Zw?oc=5",
+      "published": "2026-11-10T21:59:27.000Z",
+      "publisher": "The Perth Mint",
+      "sourceName": "호주 Perth Mint",
+      "collectionMode": "공식 도메인 뉴스 검색",
+      "category": "신제품·발행",
+      "summary": "호주 퍼스 조폐국에서 2027년형 캥거루 1/2온스 금 불리온 주화를 출시했습니다. 투자용으로 발행된 해당 제품의 상세 정보는 조폐국 홈페이지에서 확인할 수 있습니다.",
+      "summaryBasis": "RSS 제목·발췌",
+      "imageUrl": "",
+      "keywords": [
+        "퍼스 조폐국",
+        "불리온",
+        "캥거루"
       ],
       "figures": [
         {
           "label": "중량",
-          "value": "1온스"
+          "value": "1/2온스"
         }
       ],
-      "country": "캐나다",
-      "metal": "은",
+      "country": "호주",
+      "metal": "금",
+      "coinType": "불리온"
+    },
+    {
+      "title": "퍼스 조폐국, 2027년 염소의 해 0.5g 금화 출시",
+      "originalTitle": "2027 Year of the Goat 0.5g Gold Coin in Card - The Perth Mint",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWGhyOExzb0ZKa3hKVVZ6VkFqeXU5WHZLeGpubG1Xb0JEbVZaeHE2NTZtRnNsc2tLYk9jSEpacWk5a041VXN5R3RpU0JGd25oSFdDSTZGYmdfZFNWRzhmeUFTc2ZUUGFwOEVtNkgxZDVGRHI5U3dpYklBby1USm5iQ0g2YllaaXdFc21vekVnZkFBbXdPN2VfcUY1X0hDZ2h5UVd3MktxVWlWeXFjN3dWSFhuWF9DTWM5SGJBZ0ZVc3BfUTV1?oc=5",
+      "published": "2026-11-03T01:41:43.000Z",
+      "publisher": "The Perth Mint",
+      "sourceName": "호주 Perth Mint",
+      "collectionMode": "공식 도메인 뉴스 검색",
+      "category": "신제품·발행",
+      "summary": "퍼스 조폐국에서 2027년 염소의 해를 기념하는 0.5g 금화를 카드 형태로 출시했습니다. 제품의 상세 사양은 조폐국 공식 홈페이지에서 확인이 필요합니다.",
+      "summaryBasis": "RSS 제목·발췌",
+      "imageUrl": "",
+      "keywords": [
+        "퍼스 조폐국",
+        "염소의해",
+        "금화"
+      ],
+      "figures": [
+        {
+          "label": "중량",
+          "value": "0.5g"
+        }
+      ],
+      "country": "호주",
+      "metal": "금",
       "coinType": "기념주화"
     }
   ]
