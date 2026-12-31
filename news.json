@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T03:35:11.977Z",
+  "generatedAt": "2026-12-31T03:45:28.653Z",
   "demo": false,
   "errors": [],
   "sources": [
@@ -37,7 +37,7 @@
       "name": "PCGS News",
       "mode": "전문매체 뉴스 검색",
       "ok": true,
-      "candidates": 4
+      "candidates": 2
     },
     {
       "name": "미국 U.S. Mint",
@@ -61,43 +61,34 @@
       "name": "호주 Perth Mint",
       "mode": "공식 도메인 뉴스 검색",
       "ok": true,
-      "candidates": 6
+      "candidates": 5
     }
   ],
   "articles": [
     {
-      "title": "미국 조폐국, 2027년 신규 프루프 실버 이글 출시",
-      "originalTitle": "The U.S. Mint Is Starting 2027 With a Silver Eagle and Two Tiny Footprints",
-      "url": "https://coinweek.com/the-u-s-mint-is-starting-2027-with-a-silver-eagle-and-two-tiny-footprints/",
-      "published": "2026-12-28T00:24:50.000Z",
-      "publisher": "CoinWeek",
-      "sourceName": "CoinWeek",
+      "title": "미국 조폐국, 2028년 및 2034년 올림픽 기념주화 발행 예정",
+      "originalTitle": "U.S. Mint Olympic Coins for 2028 and 2034",
+      "url": "https://www.coinnews.net/2026/12/30/u-s-mint-olympic-coins-for-2028-and-2034/",
+      "published": "2026-12-30T17:34:40.000Z",
+      "publisher": "CoinNews.net",
+      "sourceName": "CoinNews.net",
       "collectionMode": "직접 RSS",
       "category": "신제품·발행",
-      "summary": "미국 조폐국이 2027년 1월 4일, 'Birth Set'의 일환으로 새로운 프루프 실버 이글을 출시합니다. 해당 제품의 가격은 185달러로 책정되었습니다. 최대 발행 한도는 150,000개로 설정되었습니다.",
+      "summary": "미국 의회가 2028년 로스앤젤레스 올림픽 및 패럴림픽과 2034년 솔트레이크시티 동계 올림픽 및 패럴림픽을 기념하는 주화 발행 법안을 승인했습니다. 이번 기념주화 프로그램에는 전통적인 5달러 금화, 표준 규격의 은화, 클래드 반달러 주화가 포함됩니다. 또한 각 프로그램마다 5온스 규격의 주화도 발행될 예정입니다.",
       "summaryBasis": "RSS 제목·발췌",
-      "imageUrl": "https://coinweek.com/wp-content/uploads/2026/12/01-CoinWeek-2027-Baby-Feet-Privy-Silver-Eagle-Featured-1600x900-x.webp",
+      "imageUrl": "https://www.coinnews.net/wp-content/uploads/2026/12/US-Mint-Olympic-Coins.jpg",
       "keywords": [
-        "실버 이글",
         "미국 조폐국",
-        "신제품"
+        "올림픽 기념주화",
+        "기념주화"
       ],
-      "figures": [
-        {
-          "label": "가격",
-          "value": "185달러"
-        },
-        {
-          "label": "최대 발행 한도",
-          "value": "150,000개"
-        }
-      ],
+      "figures": [],
       "country": "미국",
-      "metal": "은",
+      "metal": "",
       "coinType": "기념주화"
     },
     {
-      "title": "2026 FIFA 월드컵 기념주화 판매 종료 임박",
+      "title": "2026년 FIFA 월드컵 기념주화 판매 종료 임박",
       "originalTitle": "2026 World Cup Coin Sales End in Hours",
       "url": "https://www.coinnews.net/2026/12/27/2026-world-cup-coin-sales-end-in-hours/",
       "published": "2026-12-27T14:43:55.000Z",
@@ -105,7 +96,7 @@
       "sourceName": "CoinNews.net",
       "collectionMode": "직접 RSS",
       "category": "판매·수요",
-      "summary": "미국 조폐국에서 발행한 2026 FIFA 월드컵 기념주화의 직접 판매가 12월 27일 오후 3시(미 동부 표준시)에 종료됩니다. 총 7종의 제품 중 6종은 여전히 구매 가능합니다. 69달러에 판매되던 프루프 하프 달러는 현재 품절 상태입니다.",
+      "summary": "미국 조폐국에서 발행한 2026년 FIFA 월드컵 기념주화의 공식 판매가 12월 27일 오후 3시(미 동부시간 기준)에 종료됩니다. 총 7종의 제품 중 6종은 여전히 구매 가능합니다. 개별 판매되던 69달러 프루프 반달러 주화는 현재 품절 상태이나, 다른 세트 구성을 통해 구매가 가능할 수 있습니다.",
       "summaryBasis": "RSS 제목·발췌",
       "imageUrl": "https://www.coinnews.net/wp-content/uploads/2026/12/2026-FIFA-World-Cup-Commemorative-Coins-Obverses-and-Reverses-time.jpg",
       "keywords": [
@@ -115,8 +106,8 @@
       ],
       "figures": [
         {
-          "label": "프루프 하프 달러 가격",
-          "value": "69달러"
+          "label": "판매 종료 시점",
+          "value": "2026년 12월 27일 오후 3시"
         }
       ],
       "country": "미국",
@@ -124,7 +115,7 @@
       "coinType": "기념주화"
     },
     {
-      "title": "2026 FIFA 월드컵 기념주화, 역대 최저 발행량 기록 가능성",
+      "title": "2026년 월드컵 기념주화, 역대 최저 발행량 기록 가능성",
       "originalTitle": "US Mint’s 2026 World Cup Coins Could Set New Mintage Lows",
       "url": "https://www.coinnews.net/2026/12/22/2026-world-cup-coins-could-set-new-mintage-lows/",
       "published": "2026-12-22T21:56:45.000Z",
@@ -132,7 +123,7 @@
       "sourceName": "CoinNews.net",
       "collectionMode": "직접 RSS",
       "category": "판매·수요",
-      "summary": "미국 조폐국의 2026 FIFA 월드컵 기념주화가 시리즈 중 역대 최저 발행량을 기록할 것으로 보입니다. 12월 20일 기준, 미발행(uncirculated) 5달러 금화는 932개, 미발행 은달러는 5,338개가 판매되었습니다. 이는 이전 최저치보다 낮은 수치입니다.",
+      "summary": "미국 조폐국의 2026년 FIFA 월드컵 기념주화가 시리즈 중 역대 최저 발행량을 기록할 가능성이 제기되었습니다. 12월 20일 기준, 미유통 5달러 금화는 932개, 미유통 은화는 5,338개가 판매되었습니다. 이는 이전 시리즈의 최저 판매 기록을 밑도는 수치입니다.",
       "summaryBasis": "RSS 제목·발췌",
       "imageUrl": "https://www.coinnews.net/wp-content/uploads/2026/12/2026-FIFA-World-Cup-Commemorative-Coins-Obverses-and-Reverses.jpg",
       "keywords": [
@@ -142,47 +133,16 @@
       ],
       "figures": [
         {
-          "label": "미발행 5달러 금화 판매량",
+          "label": "미유통 5달러 금화 판매량",
           "value": "932개"
         },
         {
-          "label": "미발행 은달러 판매량",
+          "label": "미유통 은화 판매량",
           "value": "5,338개"
         }
       ],
       "country": "미국",
       "metal": "금, 은",
-      "coinType": "기념주화"
-    },
-    {
-      "title": "2026-W 1/10온스 골드 버팔로, 발행가 대비 높은 시장가 형성",
-      "originalTitle": "U.S. Mint’s $600 Gold Buffalo Holds Near $1,000 on eBay",
-      "url": "https://www.coinnews.net/2026/12/19/u-s-mints-600-gold-buffalo-holds-near-1000/",
-      "published": "2026-12-19T19:03:10.000Z",
-      "publisher": "CoinNews.net",
-      "sourceName": "CoinNews.net",
-      "collectionMode": "직접 RSS",
-      "category": "판매·수요",
-      "summary": "미국 조폐국이 발행한 2026-W 5달러 리버스 프루프 아메리칸 골드 버팔로가 출시 이후 이베이에서 높은 가격에 거래되고 있습니다. 12월 10일부터 18일까지 평균 거래가는 1,037.32달러로, 초기 발행가인 600달러보다 약 72.9% 높은 수준입니다.",
-      "summaryBasis": "RSS 제목·발췌",
-      "imageUrl": "https://www.coinnews.net/wp-content/uploads/2026/12/20th-Anniversary-2026-W-5-Reverse-Proof-American-Gold-Buffalo-hero.jpg",
-      "keywords": [
-        "골드 버팔로",
-        "이베이",
-        "시장가"
-      ],
-      "figures": [
-        {
-          "label": "초기 발행가",
-          "value": "600달러"
-        },
-        {
-          "label": "평균 거래가",
-          "value": "1,037.32달러"
-        }
-      ],
-      "country": "미국",
-      "metal": "금",
       "coinType": "기념주화"
     }
   ]
